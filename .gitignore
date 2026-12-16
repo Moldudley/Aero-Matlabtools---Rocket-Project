@@ -1,0 +1,13 @@
+# MATLAB autosaves and build files
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Generated outputs (rerun the scripts to rebuild)
+results/
+
+# OS / Office clutter
+desktop.ini
+Thumbs.db
+~$*
